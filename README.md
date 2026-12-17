@@ -17,6 +17,9 @@
     <img src="https://img.shields.io/badge/Platform-Nintendo%20Switch%20%7C%20Android-4BC8FF?style=for-the-badge" alt="Platforms" />
   </a>
   <img src="https://img.shields.io/badge/100%25-Offline%20%26%20Ad--Free-FF55C3?style=for-the-badge" alt="Offline and Ad-Free" />
+  <a href="https://www.virustotal.com/gui/file/1ae29085d90d298470747db35e1903be5f80bf026532400dd444cdb57d504a1d">
+    <img src="https://img.shields.io/badge/VirusTotal-Scan%20Report-394EFF?style=for-the-badge" alt="VirusTotal Scan Report" />
+  </a>
 </p>
 
 ---
