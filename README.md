@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="assets/banner.png" alt="MurdoSX Banner" width="820" />
+  <img src="assets/screenshots/00_title.jpg" alt="MurdoSX Title Screen" width="860" />
 </p>
 
 <h1 align="center">🕵️ MurdoSX</h1>
 
 <p align="center">
   <strong>Logic Murder-Mystery Puzzle Game for Nintendo Switch &amp; Android</strong><br/>
-  <em>7 Chapters · 70 Handcrafted Cases · Daily Challenge · Endless Mode · Original Synthwave Soundtrack</em>
+  <em>7 Chapters · 70 Handcrafted Cases · Daily Challenge · Offline Endless Mode · Original Synthwave Soundtrack</em>
 </p>
 
 <p align="center">
@@ -21,31 +21,68 @@
 
 ---
 
+## 📸 In-Game Screenshots / Capturas Reais do Jogo
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/screenshots/01_menu.jpg" alt="Main Menu" /><br/>
+      <sub><b>Main Menu &amp; Detective Rank</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/screenshots/02_gameplay.jpg" alt="Case Investigation" /><br/>
+      <sub><b>Case Investigation &amp; Clues</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/screenshots/03_deduction.jpg" alt="Spatial Deduction" /><br/>
+      <sub><b>Spatial Deduction, Checkmarks &amp; Auto-X</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/screenshots/04_victory.jpg" alt="Case Solved Victory" /><br/>
+      <sub><b>Case Solved! Victory Celebration &amp; XP</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/screenshots/05_suspects.jpg" alt="Suspect Database" /><br/>
+      <sub><b>28-Suspect Database &amp; Custom SFX Visualizer</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/screenshots/06_chapters.jpg" alt="Chapter Select" /><br/>
+      <sub><b>7 Atmospheric Chapters (70 Story Cases)</b></sub>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## ✨ About / Sobre o Jogo
 
-**MurdoSX** is a neon-noir logic deduction game where you investigate crime scenes across 7 atmospheric chapters — from the rain-soaked **Neon District** and **The Mansion** to the **Night Express**, **City Museum**, **Winter Garden**, **Aurora Liner**, and **Orion Moon Base**.
+**MurdoSX** is a free, 100% offline Murdoku-inspired neon-noir logic deduction game where you investigate crime scenes across 7 atmospheric chapters — from the rain-soaked **Neon District** and **The Mansion** to the **Night Express**, **City Museum**, **Winter Garden**, **Aurora Liner**, and **Orion Moon Base**.
 
 Every row and every column holds **exactly one suspect**. Combine spatial clues, room layouts, lighting, furniture, windows, and alibis to deduce where everyone was standing — and expose **who was alone in the room with the victim**.
 
-> 🇵🇹 **Em Português:** **MurdoSX** é um jogo de mistério e dedução lógica estilo neon-noir para **Nintendo Switch** e **Android** (telemóvel e tablet). Combina pistas espaciais, plantas de salas, luzes, janelas e objetos para descobrir onde estava cada suspeito e apanhar o assassino!
+> 🇵🇹 **Em Português:** **MurdoSX** é um jogo gratuito e 100% offline de mistério e dedução lógica (estilo Murdoku) para **Nintendo Switch** e **Android** (telemóvel e tablet). Combina pistas espaciais, plantas de salas, luzes, janelas e objetos para descobrir onde estava cada suspeito e apanhar o assassino!
 
 ---
 
 ## 🎮 Highlights / Funcionalidades
 
 - **70 Story Cases across 7 Chapters** with progressive grid sizes (`4×4` up to `8×8`) and story dossiers.
-- **Daily Challenge & Endless Mode** — fresh, mathematically verified unique-solution puzzles generated on the spot, including optional **Hardcore Mode (One Suspect Lies)**.
+- **Offline Endless Mode &amp; Daily Challenge** — built-in procedural puzzle generator that creates infinite brand-new maps on the spot (mathematically verified unique solutions), including optional **Hardcore Mode (One Suspect Lies)**. Perfect for flights and trips!
 - **3 Difficulty Modes** — *Rookie*, *Detective*, and *Inspector* (with lives and Gold Medals).
 - **28 Unique Suspects** — each with an original portrait, signature culprit quote, and custom synthesized SFX (browseable in the **Suspect Database**).
 - **Original Synthwave / Hotline Miami-Inspired Soundtrack** — 9 procedural 80s tracks (including adaptive endgame tension and the upbeat *Neon Victory* theme).
 - **6 Languages** — Português (PT), Português (BR), English, Español, Français, Deutsch.
-- **5 Visual Themes** — Neon, Classic, Noir B&W, Sepia, and Detective's Desk.
-- **Built-in Auto-Updater (Switch & Android)** — update directly from the main menu on both Nintendo Switch and Android.
-- **100% Offline, Free & No Ads** — no accounts, no tracking, no internet required to play.
+- **5 Visual Themes** — Neon, Classic, Noir B&amp;W, Sepia, and Detective's Desk.
+- **Built-in Auto-Updater (Switch &amp; Android)** — update directly from the main menu on both Nintendo Switch and Android.
+- **100% Free, Offline &amp; Ad-Free** — no accounts, no tracking, no internet required to play.
 
 ---
 
-## 📥 Download & Installation / Download e Instalação
+## 📥 Download &amp; Installation / Download e Instalação
 
 👉 Go to the **[Latest Release](https://github.com/emit2show/MurdoSX/releases/latest)** page and download the file for your platform:
 
@@ -55,21 +92,21 @@ Every row and every column holds **exactly one suspect**. Combine spatial clues,
 3. Launch **MurdoSX** from the Homebrew Menu.
 4. Future updates can be installed directly inside the game via **Update** in the Main Menu!
 
-### 📱 Android (Phone & Tablet `.apk`)
+### 📱 Android (Phone &amp; Tablet `.apk`)
 1. Download **`MurdoSX-vX.Y.Z.apk`** from the [Latest Release](https://github.com/emit2show/MurdoSX/releases/latest).
 2. Open the APK on your Android device (allow *"Install unknown apps"* if prompted).
 3. Tap **Install** and play in native full-screen widescreen!
 4. Future updates can be installed directly inside the game via **Update** in the Main Menu!
-   - **Touch Controls:** Tap a suspect card to select · Tap a map tile to place · **Press & Hold** a tile to toggle a Note · Drag to pan when zoomed.
+   - **Touch Controls:** Tap a suspect card to select · Tap a map tile to place · **Press &amp; Hold** a tile to toggle a Note · Drag to pan when zoomed.
 
 ---
 
-## 💬 Feedback & Bug Reports
+## 💬 Feedback &amp; Bug Reports
 
-Found a bug or have a suggestion for a future update? Feel free to open an **[Issue](https://github.com/emit2show/MurdoSX/issues)**!
+Found a bug, have feedback on puzzle difficulty, or want to suggest a feature? Feel free to open an **[Issue](https://github.com/emit2show/MurdoSX/issues)**!
 
 ---
 
 <p align="center">
-  Made with ❤️ by <a href="https://github.com/emit2show">emit2show</a>
+  Free forever · Made with ❤️ by <a href="https://github.com/emit2show">emit2show</a> (with AI assistance from Gemini)
 </p>
