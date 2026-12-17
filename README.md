@@ -40,7 +40,7 @@ Every row and every column holds **exactly one suspect**. Combine spatial clues,
 - **Original Synthwave / Hotline Miami-Inspired Soundtrack** — 9 procedural 80s tracks (including adaptive endgame tension and the upbeat *Neon Victory* theme).
 - **6 Languages** — Português (PT), Português (BR), English, Español, Français, Deutsch.
 - **5 Visual Themes** — Neon, Classic, Noir B&W, Sepia, and Detective's Desk.
-- **Built-in Switch Auto-Updater** — update directly from the main menu on Nintendo Switch.
+- **Built-in Auto-Updater (Switch & Android)** — update directly from the main menu on both Nintendo Switch and Android.
 - **100% Offline, Free & No Ads** — no accounts, no tracking, no internet required to play.
 
 ---
@@ -59,6 +59,7 @@ Every row and every column holds **exactly one suspect**. Combine spatial clues,
 1. Download **`MurdoSX-vX.Y.Z.apk`** from the [Latest Release](https://github.com/emit2show/MurdoSX/releases/latest).
 2. Open the APK on your Android device (allow *"Install unknown apps"* if prompted).
 3. Tap **Install** and play in native full-screen widescreen!
+4. Future updates can be installed directly inside the game via **Update** in the Main Menu!
    - **Touch Controls:** Tap a suspect card to select · Tap a map tile to place · **Press & Hold** a tile to toggle a Note · Drag to pan when zoomed.
 
 ---
