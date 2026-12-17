@@ -97,10 +97,10 @@ Every row and every column holds **exactly one suspect**. Combine spatial clues,
 
 ### 📱 Android (Phone &amp; Tablet `.apk`)
 1. Download **`MurdoSX-vX.Y.Z.apk`** from the [Latest Release](https://github.com/emit2show/MurdoSX/releases/latest).
-2. Open the APK on your Android device (allow *"Install unknown apps"* if prompted — *Note: because this is a newly self-signed indie APK not yet on Google Play, Play Protect may show an "unrecognized app" notice*).
-3. Tap **Install** and play in native full-screen widescreen!
-4. Built-in update checker notifies you in the Main Menu and opens the official GitHub Release link in your browser.
-   - **Minimal Permissions:** Only `INTERNET` (update check) and `VIBRATE` (optional haptic feedback). **No** `REQUEST_INSTALL_PACKAGES`, no trackers, no analytics, 100% offline gameplay.
+2. Open the APK on your Android device (allow *"Install unknown apps"* if prompted).
+3. **Google Play Protect note:** Because this is a brand-new indie APK signed with a fresh self-signed key (not on Google Play), Play Protect may show an *"App not recognized"* / *"Unsafe app blocked"* warning. You can inspect the clean **[VirusTotal Scan Report](https://www.virustotal.com/gui/file/1ae29085d90d298470747db35e1903be5f80bf026532400dd444cdb57d504a1d)** first — if you wish to proceed, tap **"More details" → "Install anyway"**.
+4. Tap **Install** and play in native full-screen widescreen!
+   - **Minimal Permissions:** Only `INTERNET` (optional update check) and `VIBRATE` (optional haptic feedback). **No** `REQUEST_INSTALL_PACKAGES`, no trackers, no analytics, 100% offline gameplay.
    - **Touch Controls:** Tap a suspect card to select · Tap a map tile to place · **Press &amp; Hold** a tile to toggle a Note · Drag to pan when zoomed.
 
 ---
