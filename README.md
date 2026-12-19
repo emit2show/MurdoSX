@@ -17,6 +17,9 @@
     <img src="https://img.shields.io/badge/Platform-Nintendo%20Switch%20%7C%20Android-4BC8FF?style=for-the-badge" alt="Platforms" />
   </a>
   <img src="https://img.shields.io/badge/100%25-Offline%20%26%20Ad--Free-FF55C3?style=for-the-badge" alt="Offline and Ad-Free" />
+  <a href="https://discord.gg/UkSnAwj8tm">
+    <img src="https://img.shields.io/badge/Discord-Join%20the%20server-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+  </a>
   <a href="https://www.virustotal.com/gui/file/1ae29085d90d298470747db35e1903be5f80bf026532400dd444cdb57d504a1d">
     <img src="https://img.shields.io/badge/VirusTotal-Scan%20Report-394EFF?style=for-the-badge" alt="VirusTotal Scan Report" />
   </a>
@@ -105,9 +108,16 @@ Every row and every column holds **exactly one suspect**. Combine spatial clues,
 
 ---
 
-## 💬 Feedback &amp; Bug Reports
+## 💬 Discord, Feedback &amp; Bug Reports
 
-Found a bug, have feedback on puzzle difficulty, or want to suggest a feature? Feel free to open an **[Issue](https://github.com/emit2show/MurdoSX/issues)**!
+Join the official **[MurdoSX Discord server](https://discord.gg/UkSnAwj8tm)** 👉 **https://discord.gg/UkSnAwj8tm**
+- 🔄 every new version is posted automatically in `#updates`
+- 🐞 `#bug-reports` and 💡 `#suggestions` to talk directly with the developer
+- 🧩 `#case-help` if you're stuck on a case · 🇵🇹 `#português`
+
+> 🇵🇹 **Em Português:** entra no **[servidor de Discord](https://discord.gg/UkSnAwj8tm)** para receberes as novidades e dares o teu feedback.
+
+You can also open an **[Issue](https://github.com/emit2show/MurdoSX/issues)** here on GitHub.
 
 ---
 
