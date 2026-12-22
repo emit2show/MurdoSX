@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>Logic Murder-Mystery Puzzle Game for Nintendo Switch &amp; Android</strong><br/>
-  <em>7 Chapters · 70 Handcrafted Cases · Daily Challenge · Offline Endless Mode · Original Synthwave Soundtrack</em>
+  <em>70 Story Cases · Rush · Daily Challenge · Two Players · Interrogation · Free Level Pass · 100% Offline</em>
 </p>
 
 <p align="center">
@@ -20,7 +20,7 @@
   <a href="https://discord.gg/UkSnAwj8tm">
     <img src="https://img.shields.io/badge/Discord-Join%20the%20server-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
   </a>
-  <a href="https://www.virustotal.com/gui/file/1ae29085d90d298470747db35e1903be5f80bf026532400dd444cdb57d504a1d">
+  <a href="https://www.virustotal.com/gui/file/08ae125113cfa442d295788fe0caf31616687526e185e1f70fe9f8716cccecd7">
     <img src="https://img.shields.io/badge/VirusTotal-Scan%20Report-394EFF?style=for-the-badge" alt="VirusTotal Scan Report" />
   </a>
 </p>
@@ -33,31 +33,61 @@
   <tr>
     <td align="center" width="50%">
       <img src="assets/screenshots/01_menu.jpg" alt="Main Menu" /><br/>
-      <sub><b>Main Menu &amp; Detective Rank</b></sub>
+      <sub><b>Main Menu</b></sub>
     </td>
     <td align="center" width="50%">
-      <img src="assets/screenshots/02_gameplay.jpg" alt="Case Investigation" /><br/>
+      <img src="assets/screenshots/02_gameplay.jpg" alt="Case Investigation &amp; Clues" /><br/>
       <sub><b>Case Investigation &amp; Clues</b></sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="assets/screenshots/03_deduction.jpg" alt="Spatial Deduction" /><br/>
-      <sub><b>Spatial Deduction, Checkmarks &amp; Auto-X</b></sub>
+      <img src="assets/screenshots/07_level_pass.jpg" alt="Free 30-Level Pass" /><br/>
+      <sub><b>Free 30-Level Pass</b></sub>
     </td>
     <td align="center" width="50%">
-      <img src="assets/screenshots/04_victory.jpg" alt="Case Solved Victory" /><br/>
-      <sub><b>Case Solved! Victory Celebration &amp; XP</b></sub>
+      <img src="assets/screenshots/08_customize.jpg" alt="Customize: 47 Suspects, Music &amp; Themes" /><br/>
+      <sub><b>Customize: 47 Suspects, Music &amp; Themes</b></sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="assets/screenshots/05_suspects.jpg" alt="Suspect Database" /><br/>
-      <sub><b>28-Suspect Database &amp; Custom SFX Visualizer</b></sub>
+      <img src="assets/screenshots/03_theme_pirates.jpg" alt="Pirates Theme" /><br/>
+      <sub><b>Pirates Theme</b></sub>
     </td>
     <td align="center" width="50%">
-      <img src="assets/screenshots/06_chapters.jpg" alt="Chapter Select" /><br/>
-      <sub><b>7 Atmospheric Chapters (70 Story Cases)</b></sub>
+      <img src="assets/screenshots/04_theme_west.jpg" alt="Wild West Theme" /><br/>
+      <sub><b>Wild West Theme</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/screenshots/05_rush.jpg" alt="Rush: 10 Cases Against the Clock" /><br/>
+      <sub><b>Rush: 10 Cases Against the Clock</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/screenshots/06_daily.jpg" alt="Daily Challenge &amp; Calendar" /><br/>
+      <sub><b>Daily Challenge &amp; Calendar</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/screenshots/09_more_modes.jpg" alt="More Modes" /><br/>
+      <sub><b>More Modes</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/screenshots/10_two_players.jpg" alt="Two Players on a Split Tablet" /><br/>
+      <sub><b>Two Players on a Split Tablet</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/screenshots/11_interrogation.jpg" alt="Interrogation: You Ask the Questions" /><br/>
+      <sub><b>Interrogation: You Ask the Questions</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/screenshots/12_victory.jpg" alt="Case Solved!" /><br/>
+      <sub><b>Case Solved!</b></sub>
     </td>
   </tr>
 </table>
@@ -70,19 +100,25 @@
 
 Every row and every column holds **exactly one suspect**. Combine spatial clues, room layouts, lighting, furniture, windows, and alibis to deduce where everyone was standing — and expose **who was alone in the room with the victim**.
 
-> 🇵🇹 **Em Português:** **MurdoSX** é um jogo gratuito e 100% offline de mistério e dedução lógica (estilo Murdoku) para **Nintendo Switch** e **Android** (telemóvel e tablet). Combina pistas espaciais, plantas de salas, luzes, janelas e objetos para descobrir onde estava cada suspeito e apanhar o assassino!
+> 🇵🇹 **Em Português:** **MurdoSX** é um jogo gratuito e 100% offline de mistério e dedução lógica (estilo Murdoku) para **Nintendo Switch** e **Android** (telemóvel e tablet). Combina pistas espaciais, plantas de salas, luzes, janelas e objetos para descobrir onde estava cada suspeito e apanhar o assassino! Tem campanha, Rush, desafio diário, modo a dois, Interrogatório e um passe de 30 níveis grátis.
 
 ---
 
 ## 🎮 Highlights / Funcionalidades
 
-- **70 Story Cases across 7 Chapters** with progressive grid sizes (`4×4` up to `8×8`) and story dossiers.
-- **Offline Endless Mode &amp; Daily Challenge** — built-in procedural puzzle generator that creates infinite brand-new maps on the spot (mathematically verified unique solutions), including optional **Hardcore Mode (One Suspect Lies)**. Perfect for flights and trips!
-- **3 Difficulty Modes** — *Rookie*, *Detective*, and *Inspector* (with lives and Gold Medals).
-- **28 Unique Suspects** — each with an original portrait, signature culprit quote, and custom synthesized SFX (browseable in the **Suspect Database**).
-- **Original Synthwave / Hotline Miami-Inspired Soundtrack** — 9 procedural 80s tracks (including adaptive endgame tension and the upbeat *Neon Victory* theme).
+- **70 Story Cases across 7 Chapters** with progressive grid sizes (`4×4` up to `8×8`) and story dossiers, plus special Christmas and New Year cases.
+- **Free Level Pass** 🆕 — 30 levels with new suspects, songs and themes to unlock. Every case you solve earns experience. Nothing to buy.
+- **Rush** — ten cases in a row against the clock, with a daily run that is the same for everyone.
+- **Daily Challenge** — a new case every day, with a calendar and streaks.
+- **Two Players** — split screen on tablets, pass the phone, or use two controllers on the Switch. Each player only sees half of the clues.
+- **Interrogation** — no clues: you ask the yes-or-no questions.
+- **Offline Endless Mode** — a built-in generator creates new maps with a single verified solution, including an optional **Hardcore Mode (One Suspect Lies)**.
+- **Customize** 🆕 — choose which suspects show up in your cases, plus the music and the theme.
+- **47 Suspects** — each with an original portrait, a culprit quote and custom synthesized sounds. 19 of them are unlocked in the level pass.
+- **11 Visual Themes** — Neon, OLED, Noir, 80s Archive and Detective's Desk, plus six scenery themes from the level pass: Shelter, Cyberpunk, Pirates, Block World, Wild West and Haunted Mansion.
+- **Original Soundtrack** — synthwave, piano, acoustic guitar or rock, plus six new songs from the level pass.
+- **Playable Tutorial** and **3 Difficulty Modes** — *Rookie*, *Detective*, and *Inspector* (with lives and Gold Medals).
 - **6 Languages** — Português (PT), Português (BR), English, Español, Français, Deutsch.
-- **5 Visual Themes** — Neon, Classic, Noir B&amp;W, Sepia, and Detective's Desk.
 - **Built-in Auto-Updater (Switch &amp; Android)** — update directly from the main menu on both Nintendo Switch and Android.
 - **100% Free, Offline &amp; Ad-Free** — no accounts, no tracking, no internet required to play.
 
@@ -101,7 +137,7 @@ Every row and every column holds **exactly one suspect**. Combine spatial clues,
 ### 📱 Android (Phone &amp; Tablet `.apk`)
 1. Download **`MurdoSX-vX.Y.Z.apk`** from the [Latest Release](https://github.com/emit2show/MurdoSX/releases/latest).
 2. Open the APK on your Android device (allow *"Install unknown apps"* if prompted).
-3. **Google Play Protect note:** Because this is a brand-new indie APK signed with a fresh self-signed key (not on Google Play), Play Protect may show an *"App not recognized"* / *"Unsafe app blocked"* warning. You can inspect the clean **[VirusTotal Scan Report](https://www.virustotal.com/gui/file/1ae29085d90d298470747db35e1903be5f80bf026532400dd444cdb57d504a1d)** first — if you wish to proceed, tap **"More details" → "Install anyway"**.
+3. **Google Play Protect note:** Because this is a brand-new indie APK signed with a fresh self-signed key (not on Google Play), Play Protect may show an *"App not recognized"* / *"Unsafe app blocked"* warning. You can inspect the clean **[VirusTotal Scan Report](https://www.virustotal.com/gui/file/08ae125113cfa442d295788fe0caf31616687526e185e1f70fe9f8716cccecd7)** first — if you wish to proceed, tap **"More details" → "Install anyway"**.
 4. Tap **Install** and play in native full-screen widescreen!
    - **Minimal Permissions:** Only `INTERNET` (optional update check) and `VIBRATE` (optional haptic feedback). **No** `REQUEST_INSTALL_PACKAGES`, no trackers, no analytics, 100% offline gameplay.
    - **Touch Controls:** Tap a suspect card to select · Tap a map tile to place · **Press &amp; Hold** a tile to toggle a Note · Drag to pan when zoomed.
