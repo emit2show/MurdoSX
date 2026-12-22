@@ -20,7 +20,7 @@
   <a href="https://discord.gg/UkSnAwj8tm">
     <img src="https://img.shields.io/badge/Discord-Join%20the%20server-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
   </a>
-  <a href="https://www.virustotal.com/gui/file/b7e3a7759ec6494544c2880d6fdafb50dbea50688f1888e4b50a172054236825">
+  <a href="https://www.virustotal.com/gui/file/1f54ab1231a7577417c6dd626f37d7dfeb02d48e2b75e38a4639c475031d9301">
     <img src="https://img.shields.io/badge/VirusTotal-Scan%20Report-394EFF?style=for-the-badge" alt="VirusTotal Scan Report" />
   </a>
 </p>
@@ -90,6 +90,16 @@
       <sub><b>Case Solved!</b></sub>
     </td>
   </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/screenshots/13_campaign.jpg" alt="Campaign: 150 Cases" /><br/>
+      <sub><b>Campaign: 150 Cases</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/screenshots/14_cases.jpg" alt="Pick a Case" /><br/>
+      <sub><b>Pick a Case</b></sub>
+    </td>
+  </tr>
 </table>
 
 ---
@@ -137,7 +147,7 @@ Every row and every column holds **exactly one suspect**. Combine spatial clues,
 ### 📱 Android (Phone &amp; Tablet `.apk`)
 1. Download **`MurdoSX-vX.Y.Z.apk`** from the [Latest Release](https://github.com/emit2show/MurdoSX/releases/latest).
 2. Open the APK on your Android device (allow *"Install unknown apps"* if prompted).
-3. **Google Play Protect note:** Because this is a brand-new indie APK signed with a fresh self-signed key (not on Google Play), Play Protect may show an *"App not recognized"* / *"Unsafe app blocked"* warning. You can inspect the clean **[VirusTotal Scan Report](https://www.virustotal.com/gui/file/b7e3a7759ec6494544c2880d6fdafb50dbea50688f1888e4b50a172054236825)** first — if you wish to proceed, tap **"More details" → "Install anyway"**.
+3. **Google Play Protect note:** Because this is a brand-new indie APK signed with a fresh self-signed key (not on Google Play), Play Protect may show an *"App not recognized"* / *"Unsafe app blocked"* warning. You can inspect the clean **[VirusTotal Scan Report](https://www.virustotal.com/gui/file/1f54ab1231a7577417c6dd626f37d7dfeb02d48e2b75e38a4639c475031d9301)** first — if you wish to proceed, tap **"More details" → "Install anyway"**.
 4. Tap **Install** and play in native full-screen widescreen!
    - **Minimal Permissions:** Only `INTERNET` (optional update check) and `VIBRATE` (optional haptic feedback). **No** `REQUEST_INSTALL_PACKAGES`, no trackers, no analytics, 100% offline gameplay.
    - **Touch Controls:** Tap a suspect card to select · Tap a map tile to place · **Press &amp; Hold** a tile to toggle a Note · Drag to pan when zoomed.
