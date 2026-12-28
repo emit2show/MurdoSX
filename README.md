@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>Logic Murder-Mystery Puzzle Game for Nintendo Switch &amp; Android</strong><br/>
-  <em>70 Story Cases · Rush · Daily Challenge · Two Players · Interrogation · Free Level Pass · 100% Offline</em>
+  <em>70 Story Cases · Colors · Rush · Daily Challenge · Two Players · Interrogation · Free Level Pass · 100% Offline</em>
 </p>
 
 <p align="center">
@@ -20,7 +20,7 @@
   <a href="https://discord.gg/UkSnAwj8tm">
     <img src="https://img.shields.io/badge/Discord-Join%20the%20server-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
   </a>
-  <a href="https://www.virustotal.com/gui/file/660b5588262ee38bf17f96932bbde51c52addb981c78f74b43bb0d18fe06e227">
+  <a href="https://www.virustotal.com/gui/file/61e05a5e0c9654594150ab150b8157e2bfc84d268bce8762e848cf8768d86cd8">
     <img src="https://img.shields.io/badge/VirusTotal-Scan%20Report-394EFF?style=for-the-badge" alt="VirusTotal Scan Report" />
   </a>
 </p>
@@ -38,6 +38,16 @@
     <td align="center" width="50%">
       <img src="assets/screenshots/02_gameplay.jpg" alt="Case Investigation &amp; Clues" /><br/>
       <sub><b>Case Investigation &amp; Clues</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/screenshots/15_colors.jpg" alt="Colors: One Suspect Hidden in Each Color" /><br/>
+      <sub><b>Colors: One Suspect Hidden in Each Color</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/screenshots/16_color_rush.jpg" alt="Color Rush" /><br/>
+      <sub><b>Color Rush</b></sub>
     </td>
   </tr>
   <tr>
@@ -110,20 +120,21 @@
 
 Every row and every column holds **exactly one suspect**. Combine spatial clues, room layouts, lighting, furniture, windows, and alibis to deduce where everyone was standing — and expose **who was alone in the room with the victim**.
 
-> 🇵🇹 **Em Português:** **MurdoSX** é um jogo gratuito e 100% offline de mistério e dedução lógica (estilo Murdoku) para **Nintendo Switch** e **Android** (telemóvel e tablet). Combina pistas espaciais, plantas de salas, luzes, janelas e objetos para descobrir onde estava cada suspeito e apanhar o assassino! Tem campanha, Rush, desafio diário, modo a dois, Interrogatório e um passe de 30 níveis grátis.
+> 🇵🇹 **Em Português:** **MurdoSX** é um jogo gratuito e 100% offline de mistério e dedução lógica (estilo Murdoku) para **Nintendo Switch** e **Android** (telemóvel e tablet). Combina pistas espaciais, plantas de salas, luzes, janelas e objetos para descobrir onde estava cada suspeito e apanhar o assassino! Tem campanha, modo Cores, Rush, desafio diário, modo a dois, Interrogatório e um passe de 30 níveis grátis.
 
 ---
 
 ## 🎮 Highlights / Funcionalidades
 
 - **70 Story Cases across 7 Chapters** with progressive grid sizes (`4×4` up to `8×8`) and story dossiers, plus special Christmas and New Year cases.
-- **Free Level Pass** 🆕 — 30 levels with new suspects, songs and themes to unlock. Every case you solve earns experience. Nothing to buy.
-- **Rush** — ten cases in a row against the clock, with a daily run that is the same for everyone.
+- **Free Level Pass** — 30 levels with new suspects, songs and themes to unlock. Every case you solve earns experience. Nothing to buy.
+- **Colors** 🆕 — one suspect hides in each color, one per row and one per column, and they never touch. You place every X yourself. Maps from `5×5` to `8×8`, always solvable by logic alone.
+- **Rush** — ten cases in a row against the clock, with clues or with **colors** 🆕, and a daily run that is the same for everyone.
 - **Daily Challenge** — a new case every day, with a calendar and streaks.
 - **Two Players** — split screen on tablets, pass the phone, or use two controllers on the Switch. Each player only sees half of the clues.
 - **Interrogation** — no clues: you ask the yes-or-no questions.
 - **Offline Endless Mode** — a built-in generator creates new maps with a single verified solution, including an optional **Hardcore Mode (One Suspect Lies)**.
-- **Customize** 🆕 — choose which suspects show up in your cases, plus the music and the theme.
+- **Customize** — choose which suspects show up in your cases, plus the music and the theme.
 - **47 Suspects** — each with an original portrait, a culprit quote and custom synthesized sounds. 19 of them are unlocked in the level pass.
 - **11 Visual Themes** — Neon, OLED, Noir, 80s Archive and Detective's Desk, plus six scenery themes from the level pass: Shelter, Cyberpunk, Pirates, Block World, Wild West and Haunted Mansion.
 - **Original Soundtrack** — synthwave, piano, acoustic guitar or rock, plus six new songs from the level pass.
@@ -147,7 +158,7 @@ Every row and every column holds **exactly one suspect**. Combine spatial clues,
 ### 📱 Android (Phone &amp; Tablet `.apk`)
 1. Download **`MurdoSX-vX.Y.Z.apk`** from the [Latest Release](https://github.com/emit2show/MurdoSX/releases/latest).
 2. Open the APK on your Android device (allow *"Install unknown apps"* if prompted).
-3. **Google Play Protect note:** Because this is a brand-new indie APK signed with a fresh self-signed key (not on Google Play), Play Protect may show an *"App not recognized"* / *"Unsafe app blocked"* warning. You can inspect the clean **[VirusTotal Scan Report](https://www.virustotal.com/gui/file/660b5588262ee38bf17f96932bbde51c52addb981c78f74b43bb0d18fe06e227)** first — if you wish to proceed, tap **"More details" → "Install anyway"**.
+3. **Google Play Protect note:** Because this is a brand-new indie APK signed with a fresh self-signed key (not on Google Play), Play Protect may show an *"App not recognized"* / *"Unsafe app blocked"* warning. You can inspect the clean **[VirusTotal Scan Report](https://www.virustotal.com/gui/file/61e05a5e0c9654594150ab150b8157e2bfc84d268bce8762e848cf8768d86cd8)** first — if you wish to proceed, tap **"More details" → "Install anyway"**.
 4. Tap **Install** and play in native full-screen widescreen!
    - **Minimal Permissions:** Only `INTERNET` (optional update check) and `VIBRATE` (optional haptic feedback). **No** `REQUEST_INSTALL_PACKAGES`, no trackers, no analytics, 100% offline gameplay.
    - **Touch Controls:** Tap a suspect card to select · Tap a map tile to place · **Press &amp; Hold** a tile to toggle a Note · Drag to pan when zoomed.
